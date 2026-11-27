@@ -7,6 +7,8 @@ const v60Recipes: ICoffeeMakerRecipeGroup = {
   recipes: [
     {
       yields: 1,
+      coffeeGrams: 15,
+      waterGrams: 250,
       description:
         "A simple and repeatable way to make a single cup V60. Use 15g of medium to finely ground coffee. The darker the roast, the coarser you may want to go and slightly cooler water. ",
       steps: [
@@ -53,6 +55,8 @@ const v60Recipes: ICoffeeMakerRecipeGroup = {
     },
     {
       yields: 2,
+      coffeeGrams: 30,
+      waterGrams: 500,
       description:
         "A simple and repeatable way to make a two cup V60. Use 30g of medium to finely ground coffee. The darker the roast, the coarser you may want to go and slightly cooler water.",
       steps: [
@@ -92,6 +96,8 @@ const aeropressRecipes: ICoffeeMakerRecipeGroup = {
   recipes: [
     {
       yields: 1,
+      coffeeGrams: 15,
+      waterGrams: 250,
       description: "Inverted Aeropress recipe. Use 15g of coffee.",
       steps: [
         {

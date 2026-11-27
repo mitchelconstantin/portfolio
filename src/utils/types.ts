@@ -1,5 +1,7 @@
 export interface ICoffeeRecipe {
   yields: number;
+  coffeeGrams?: number;
+  waterGrams?: number;
   description?: string;
   steps?: {start?: string, end?: string, description: string}[];
   reference?: {name: string, link: string};
